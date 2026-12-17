@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0485-max-consecutive-ones) |
 | [0561-array-partition](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0561-array-partition) |
+| [0566-reshape-the-matrix](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0566-reshape-the-matrix) |
 | [0605-can-place-flowers](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0724-find-pivot-index) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0074-search-a-2d-matrix) |
+| [0566-reshape-the-matrix](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0566-reshape-the-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/1572-matrix-diagonal-sum) |
 ## Divide and Conquer
 |  |
@@ -212,4 +214,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0724-find-pivot-index) |
+## Simulation
+|  |
+| ------- |
+| [0566-reshape-the-matrix](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0566-reshape-the-matrix) |
 <!---LeetCode Topics End-->
