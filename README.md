@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0881-boats-to-save-people) |
 | [0896-monotonic-array](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0896-monotonic-array) |
 | [1051-height-checker](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/1051-height-checker) |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Binary Search
 |  |
