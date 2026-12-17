@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0724-find-pivot-index) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0867-transpose-matrix](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0867-transpose-matrix) |
 | [0881-boats-to-save-people](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0881-boats-to-save-people) |
 | [0896-monotonic-array](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0905-sort-array-by-parity) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0074-search-a-2d-matrix) |
 | [0566-reshape-the-matrix](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0566-reshape-the-matrix) |
+| [0867-transpose-matrix](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/1572-matrix-diagonal-sum) |
 ## Divide and Conquer
 |  |
@@ -218,4 +220,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0566-reshape-the-matrix](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0566-reshape-the-matrix) |
+| [0867-transpose-matrix](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0867-transpose-matrix) |
 <!---LeetCode Topics End-->
