@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0881-boats-to-save-people](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0881-boats-to-save-people) |
 | [0896-monotonic-array](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0896-monotonic-array) |
+| [0905-sort-array-by-parity](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/1051-height-checker) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0414-third-maximum-number) |
 | [0561-array-partition](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0561-array-partition) |
 | [0881-boats-to-save-people](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0881-boats-to-save-people) |
+| [0905-sort-array-by-parity](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/1051-height-checker) |
 ## Heap (Priority Queue)
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0881-boats-to-save-people](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0881-boats-to-save-people) |
+| [0905-sort-array-by-parity](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0977-squares-of-a-sorted-array) |
 ## String
 |  |
