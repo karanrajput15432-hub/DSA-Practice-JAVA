@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0414-third-maximum-number) |
 | [0561-array-partition](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0561-array-partition) |
 | [0704-binary-search](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0704-binary-search) |
+| [0724-find-pivot-index](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0724-find-pivot-index) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0881-boats-to-save-people](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0881-boats-to-save-people) |
 | [0896-monotonic-array](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0896-monotonic-array) |
@@ -199,4 +200,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/1051-height-checker) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/karanrajput15432-hub/DSA-Practice-JAVA/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
